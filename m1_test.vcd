@@ -1,0 +1,203 @@
+$date
+	Sun Jun 21 23:48:26 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module tb_m1 $end
+$var wire 1 ! rst $end
+$var wire 32 " rd2 [31:0] $end
+$var wire 32 # rd1 [31:0] $end
+$var wire 32 $ pc_plus_4 [31:0] $end
+$var wire 32 % pc [31:0] $end
+$var wire 32 & mux_out [31:0] $end
+$var wire 32 ' mem_data_out [31:0] $end
+$var reg 1 ( clk $end
+$var reg 32 ) mem_addr [31:0] $end
+$var reg 32 * mem_data_in [31:0] $end
+$var reg 1 + mem_we $end
+$var reg 32 , mux_in0 [31:0] $end
+$var reg 32 - mux_in1 [31:0] $end
+$var reg 1 . mux_sel $end
+$var reg 32 / next_pc [31:0] $end
+$var reg 5 0 rd [4:0] $end
+$var reg 1 1 rf_we $end
+$var reg 5 2 rs1 [4:0] $end
+$var reg 5 3 rs2 [4:0] $end
+$var reg 1 4 rst_n $end
+$var reg 32 5 wd [31:0] $end
+$scope module ADDER_INST $end
+$var wire 32 6 b [31:0] $end
+$var wire 32 7 sum [31:0] $end
+$var wire 32 8 a [31:0] $end
+$upscope $end
+$scope module DMEM $end
+$var wire 32 9 addr [31:0] $end
+$var wire 1 ( clk $end
+$var wire 32 : data_in [31:0] $end
+$var wire 32 ; data_out [31:0] $end
+$var wire 1 ! rst $end
+$var wire 1 + we $end
+$var wire 30 < word_addr [29:0] $end
+$var parameter 32 = MEM_DEPTH $end
+$upscope $end
+$scope module MUX_INST $end
+$var wire 32 > data0 [31:0] $end
+$var wire 32 ? data1 [31:0] $end
+$var wire 1 . sel $end
+$var wire 32 @ out [31:0] $end
+$upscope $end
+$scope module PC_INST $end
+$var wire 1 ( clk $end
+$var wire 32 A next_pc [31:0] $end
+$var wire 1 4 rst_n $end
+$var reg 32 B pc [31:0] $end
+$upscope $end
+$scope module REGFILE $end
+$var wire 1 ( clk $end
+$var wire 5 C rd [4:0] $end
+$var wire 1 1 rf_we $end
+$var wire 5 D rs1 [4:0] $end
+$var wire 5 E rs2 [4:0] $end
+$var wire 1 ! rst $end
+$var wire 32 F wd [31:0] $end
+$var wire 32 G rd2 [31:0] $end
+$var wire 32 H rd1 [31:0] $end
+$var integer 32 I i [31:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+b1000000 =
+$end
+#0
+$dumpvars
+bx I
+b0 H
+b0 G
+b0 F
+b0 E
+b0 D
+b0 C
+b0 B
+b0 A
+b1010101010101010 @
+b1011101110111011 ?
+b1010101010101010 >
+b0 <
+bx ;
+b0 :
+b0 9
+b0 8
+b100 7
+b100 6
+b0 5
+04
+b0 3
+b0 2
+01
+b0 0
+b0 /
+0.
+b1011101110111011 -
+b1010101010101010 ,
+0+
+b0 *
+b0 )
+0(
+bx '
+b1010101010101010 &
+b0 %
+b100 $
+b0 #
+b0 "
+1!
+$end
+#5000
+b100000 I
+1(
+#10000
+0(
+#15000
+b1000 $
+b1000 7
+b100 %
+b100 8
+b100 B
+0!
+1(
+b100 /
+b100 A
+14
+#20000
+0(
+#25000
+1(
+#30000
+0(
+#35000
+1(
+#36000
+b1011101110111011 &
+b1011101110111011 @
+1.
+#40000
+b11011110101011011011111011101111 5
+b11011110101011011011111011101111 F
+b1 0
+b1 C
+11
+0(
+#45000
+1(
+#50000
+b11011110101011011011111011101111 #
+b11011110101011011011111011101111 H
+b1 2
+b1 D
+01
+0(
+#55000
+1(
+#60000
+b11111111111111111111111111111111 5
+b11111111111111111111111111111111 F
+b0 0
+b0 C
+11
+0(
+#65000
+1(
+#70000
+01
+0(
+#75000
+1(
+#80000
+b100 <
+b10010001101000101011001111000 *
+b10010001101000101011001111000 :
+b10000 )
+b10000 9
+1+
+0(
+#85000
+b10010001101000101011001111000 '
+b10010001101000101011001111000 ;
+1(
+#90000
+0+
+0(
+#95000
+1(
+#100000
+0(
+#105000
+1(
+#110000
+0(
+#111000
